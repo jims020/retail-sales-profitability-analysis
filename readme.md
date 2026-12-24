@@ -202,10 +202,12 @@ Retail-Sales-Profitability-Analysis/
 
 ## Dataset Availability
 
+- **Dataset:** Sample Superstore
+- **Original File:** `Sample_Superstore_Raw.xls`
+- **Source:** Tableau Sample Superstore Dataset
+- **Dataset Usage:** Used for educational and analytical purposes.
+
 The original and cleaned datasets are not included in this repository.
-
-Dataset source: [Add the verified original dataset source URL here]
-
 ## Project Status
 
 - Data inspection and cleaning: Completed
