@@ -211,7 +211,7 @@ Dataset source: [Add the verified original dataset source URL here]
 - Data inspection and cleaning: Completed
 - SQL analysis: Completed
 - Power BI dashboard: Completed
-- GitHub documentation and upload: In progress
+- GitHub documentation and upload: Completed
 
 ## Author
 
